@@ -1,0 +1,8 @@
+
+{
+  "name": "Luebra Smart Concept - AI Engineer Showcase",
+  "description": "A high-end concept application for Luebra, demonstrating automated customer service for the Saudi market including an AI chatbot, ROI calculator, and technical integrations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
